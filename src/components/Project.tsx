@@ -6,6 +6,7 @@ import '../assets/styles/Project.scss';
 
 const MEDIA = "https://raw.githubusercontent.com/jwu0216/monte-carlo-path-tracer/main/media";
 const REFLEX_VIDEO = "https://www.youtube.com/watch?v=NchOIAa7h9A";
+const PAYMENT_DESK_DEMO = "https://d5f5hdg4rcinq.cloudfront.net";
 
 function Project() {
     const [showDetails, setShowDetails] = useState<boolean>(false);
@@ -50,9 +51,14 @@ function Project() {
                 </div>
             </div>
             <div className="project">
-                <a href="https://github.com/jwu0216/payment-desk" target="_blank" rel="noreferrer"><img src={paymentDeskThumb} className="zoom" alt="Payment Desk review page with two swapped digits marked in a payment reference" width="100%"/></a>
-                <a href="https://github.com/jwu0216/payment-desk" target="_blank" rel="noreferrer"><h2>Payment Desk: Payment Matching App</h2></a>
-                <p>A web app (Python, FastAPI, PostgreSQL, React, TypeScript) that compares a company's payment records with its bank statement. It closes exact matches and sends uncertain ones to a person, with the differences marked. On 20 months of made-up data kept aside for testing, it closed 8,600 payments automatically with none wrong.</p>
+                <a href={PAYMENT_DESK_DEMO} target="_blank" rel="noreferrer"><img src={paymentDeskThumb} className="zoom" alt="Payment Desk review page with two swapped digits marked in a payment reference" width="100%"/></a>
+                <a href={PAYMENT_DESK_DEMO} target="_blank" rel="noreferrer"><h2>Payment Desk: Payment Matching App</h2></a>
+                <p>A web app (Python, FastAPI, PostgreSQL, React, TypeScript, Docker, AWS) that compares a company's payment records with its bank statement. It closes exact matches and sends uncertain ones to a person, with the differences marked. On 20 months of made-up data kept aside for testing, it closed 8,600 payments automatically with none wrong, and missed 343.</p>
+                <div className="project-links">
+                    <a href={PAYMENT_DESK_DEMO} target="_blank" rel="noreferrer">Try the live demo ↗</a>
+                    <a href="https://youtu.be/f5rE6asKsFs" target="_blank" rel="noreferrer">Watch the video ↗</a>
+                    <a href="https://github.com/jwu0216/payment-desk" target="_blank" rel="noreferrer">See the code ↗</a>
+                </div>
             </div>
             <div className="project">
                 <a href="https://github.com/jwu0216/monte-carlo-path-tracer" target="_blank" rel="noreferrer"><img src={`${MEDIA}/renders/6-teapot-glass-1024spp.png`} className="zoom" alt="Glass teapot rendered with the path tracer" width="100%" style={{ objectPosition: "center 10%" }}/></a>

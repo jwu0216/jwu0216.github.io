@@ -70,7 +70,7 @@ function Project() {
             <div className="project">
                 <a href="https://github.com/jwu0216/Recall" target="_blank" rel="noreferrer"><img src={recallThumb} className="zoom" alt="Recall app screens: home, an AI answer with sources, and a saved plant memory" width="100%"/></a>
                 <a href="https://github.com/jwu0216/Recall" target="_blank" rel="noreferrer"><h2>Recall: AI Memory Assistant</h2></a>
-                <p>A local-first iOS memory assistant (SwiftUI, OpenAI API) with Share Sheet capture, semantic retrieval, and natural-language querying, built on an on-device pipeline using SwiftData, OCR, embeddings, and cosine similarity.</p>
+                <p>A local-first iOS memory assistant (SwiftUI, OpenAI API) with Share Sheet capture, semantic retrieval, and natural-language querying, using on-device OCR and search ranking, with OpenAI for embeddings and answers.</p>
             </div>
         </div>
     </div>

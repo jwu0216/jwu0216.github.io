@@ -23,6 +23,7 @@ const labelsSecond = [
     "Python",
     "PyTorch",
     "ComfyUI",
+    "OpenAI API",
     "Stable Diffusion",
     "ControlNet",
     "LoRA",
@@ -31,11 +32,17 @@ const labelsSecond = [
 ];
 
 const labelsThird = [
+    "Python",
     "TypeScript",
     "JavaScript",
+    "React",
+    "FastAPI",
+    "SQL",
+    "PostgreSQL",
+    "Docker",
+    "AWS",
     "HTML",
     "CSS",
-    "FastAPI",
     "Swift",
     "Kotlin",
     "Git",
@@ -48,12 +55,12 @@ function Expertise() {
             <h1>Expertise</h1>
             <div className="skills-grid">
                 <div className="skill">
-                    <FontAwesomeIcon icon={faUnity} size="3x"/>
-                    <h3>Real-Time Graphics & Tech Art</h3>
-                    <p>I build gameplay systems and visual effects in Unity and Unreal Engine 5, write custom HLSL shaders, and optimize rendering. At NeuroFlex I cut draw calls by up to 70% in static scenes. I also wrote a Monte Carlo path tracer from scratch.</p>
+                    <FontAwesomeIcon icon={faJs} size="3x"/>
+                    <h3>Full-Stack Apps</h3>
+                    <p>I built Payment Desk, a web app that matches payment records to bank statements, and put it online with Docker and AWS. I also built an internal documentation portal at OpenText and the Android client for a team budgeting app.</p>
                     <div className="flex-chips">
                         <span className="chip-title">Tech stack:</span>
-                        {labelsFirst.map((label, index) => (
+                        {labelsThird.map((label, index) => (
                             <Chip key={index} className='chip' label={label} />
                         ))}
                     </div>
@@ -61,8 +68,8 @@ function Expertise() {
 
                 <div className="skill">
                     <FontAwesomeIcon icon={faPython} size="3x"/>
-                    <h3>Artist-Facing AI Tools</h3>
-                    <p>At Infold Games I built Substance 3D Designer and Sampler plugins that connect artists' tools to ComfyUI, built image-resizing tools and custom ComfyUI nodes, helped build an AI LOD plugin for Unreal Engine 5, and helped extend ComfyUI into a multi-user tool for studio artists.</p>
+                    <h3>AI Tools & Integrations</h3>
+                    <p>At Infold Games I built plugins that connect Substance 3D to ComfyUI, wrote custom ComfyUI nodes, and helped extend ComfyUI into a multi-user tool for the studio. On my own I built Recall, an iOS app that answers questions from your saved links, photos, and documents.</p>
                     <div className="flex-chips">
                         <span className="chip-title">Tech stack:</span>
                         {labelsSecond.map((label, index) => (
@@ -72,12 +79,12 @@ function Expertise() {
                 </div>
 
                 <div className="skill">
-                    <FontAwesomeIcon icon={faJs} size="3x"/>
-                    <h3>Apps & Internal Platforms</h3>
-                    <p>I build the tools teams use every day: an internal documentation portal at OpenText, an on-device AI memory assistant for iOS, and an Android client for a team budgeting app.</p>
+                    <FontAwesomeIcon icon={faUnity} size="3x"/>
+                    <h3>Real-Time Graphics & Simulation</h3>
+                    <p>I build gameplay systems and visual effects in Unity and Unreal Engine 5, write custom HLSL shaders, and optimize rendering. At NeuroFlex I cut draw calls by up to 70% in static scenes. I also wrote a Monte Carlo path tracer from scratch.</p>
                     <div className="flex-chips">
                         <span className="chip-title">Tech stack:</span>
-                        {labelsThird.map((label, index) => (
+                        {labelsFirst.map((label, index) => (
                             <Chip key={index} className='chip' label={label} />
                         ))}
                     </div>

@@ -17,8 +17,8 @@ function Main() {
             <a href="https://www.linkedin.com/in/jenniferwu03" target="_blank" rel="noreferrer"><LinkedInIcon/></a>
           </div>
           <h1>Jennifer Wu</h1>
-          <p>I build tools and interactive systems for artists and users.</p>
-          <p className="subtitle">CS @ University of Waterloo · Unity · Unreal Engine 5 · Generative AI</p>
+          <p>I build full-stack apps, AI tools and interactive 3D software.</p>
+          <p className="subtitle">Computer Science graduate, University of Waterloo · Python · TypeScript · React · Unity</p>
 
           <div className="mobile_social_icons">
             <a href="https://github.com/jwu0216" target="_blank" rel="noreferrer"><GitHubIcon/></a>
